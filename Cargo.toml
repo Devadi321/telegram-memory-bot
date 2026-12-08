@@ -1,0 +1,10 @@
+[package]
+name = "telegram-memory-bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# std-only on purpose, like the other Rust projects.
+# Telegram calls go through `curl` (same as telegram-autopost) because
+# std Rust has no TLS. The brain is the vector-memory-brain binary next
+# door — this bot is just its Telegram front door.
